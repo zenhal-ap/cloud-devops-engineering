@@ -2,7 +2,14 @@
 
 Welcome to my Cloud & DevOps Engineering portfolio.
 
-I'm a BCA graduate from Kerala, India, building practical skills in Linux system administration, AWS cloud infrastructure, automation, containerization, and CI/CD through hands-on projects and technical documentation.
+I'm a BCA graduate from Kerala, India, and a **Red Hat Certified System Administrator (RHCSA)** building practical skills in Linux system administration, AWS cloud infrastructure, automation, containerization, monitoring, and CI/CD through hands-on projects and technical documentation.
+
+## 🏆 Certifications & Training
+
+- **Red Hat Certified System Administrator (RHCSA)** – Red Hat EX200, 2026
+- **Cloud & DevOps Engineering** – IPSR Solutions Ltd (Industry-Led Training, A Grade, May–August 2026)
+- **Python & Flutter Training** – Regional Technologies
+- **Python for Data Science** – NPTEL
 
 ## Technical Skills
 
@@ -12,15 +19,15 @@ I'm a BCA graduate from Kerala, India, building practical skills in Linux system
 - **Web Servers:** Nginx, Apache HTTP Server
 - **Automation:** Ansible, Shell Scripting
 - **CI/CD & Version Control:** Jenkins, Git, GitHub
-- **Containerization:** Docker
+- **Containerization:** Docker, Docker Compose
+- **Monitoring & Observability:** Prometheus, Grafana, Node Exporter, Blackbox Exporter, Nagios, Zabbix, CloudWatch
 - **Databases:** MariaDB, MySQL
-- **Monitoring:** Nagios, Zabbix, CloudWatch
 - **Networking & Security:** DNS, SSL/TLS, SELinux, firewalld, Security Groups, NACLs
-- **Programming & Web Technologies:** Python, Flask, PHP, HTML, CSS, JavaScript
+- **Programming & Web Technologies:** Python, Flask, Boto3, PHP, HTML, CSS, JavaScript
 
 ## Practical Work & Documentation
 
-This repository contains PDF documentation of my Cloud & DevOps practical tasks, including commands, configurations, implementation steps, and verification procedures.
+This repository contains PDF documentation of my Cloud & DevOps practical tasks, including commands, configurations, implementation steps, screenshots, and verification procedures.
 
 ### Linux & Web Server Administration
 
@@ -44,12 +51,12 @@ This repository contains PDF documentation of my Cloud & DevOps practical tasks,
 - MariaDB Database Backup to Amazon S3
 - S3 Static Website Hosting
 - PHP Application Deployment with Application Load Balancer and Auto Scaling
-- AWS Elastic Beanstalk Application Provisioning and Configuration
+- AWS Elastic Beanstalk Application Provisioning and Infrastructure Configuration
 
 ### Automation, CI/CD & Containers
 
 - Ansible Automation for WordPress Hosting
-- Jenkins Installation on Amazon Linux
+- Jenkins Installation and Automation Server Setup on Amazon Linux
 - Docker Installation and Custom Image Building
 - Persistent Web Hosting Using Docker
 - Git and GitHub Version Control with Collaborative Workflows
@@ -58,6 +65,9 @@ This repository contains PDF documentation of my Cloud & DevOps practical tasks,
 
 - Server Monitoring Using Nagios and Zabbix
 - Disk Usage Monitoring with AWS SNS Email Notifications
+- Prometheus and Grafana Monitoring Stack on AWS
+- Website Availability Monitoring Using Blackbox Exporter
+- Prometheus Alert Rules and Website Downtime Testing
 - Amazon SES SMTP Integration with PHP and PHPMailer
 - Web and System Performance Tuning
 - Basics of Web Hosting and DNS
@@ -65,11 +75,24 @@ This repository contains PDF documentation of my Cloud & DevOps practical tasks,
 ### WordPress Hosting Projects
 
 - WordPress Hosting with SFTP, phpMyAdmin and SSL
-- Ansible-Based WordPress Hosting with Nginx, PHP and MariaDB
+- Ansible-Based WordPress Hosting with Nginx, PHP, MariaDB, SFTP, phpMyAdmin and SSL
 
-## Featured Project
+## Featured Projects
 
-### Cloud Security Checker
+### 1. Prometheus & Grafana Monitoring Stack on AWS
+
+Built a monitoring system on AWS EC2 using Prometheus, Grafana, Docker Compose, Node Exporter and Blackbox Exporter.
+
+- Monitored two AWS EC2 instances.
+- Collected CPU, memory, disk and network metrics using Node Exporter.
+- Created Grafana dashboards using Node Exporter Full.
+- Monitored website availability using Blackbox Exporter.
+- Created a Prometheus WebsiteDown alert rule.
+- Tested alert generation and recovery by stopping and restarting Nginx.
+
+**Technologies:** AWS EC2, Amazon Linux 2023, Docker Compose, Prometheus, Grafana, Node Exporter, Blackbox Exporter, Nginx.
+
+### 2. Cloud Security Checker
 
 A Python-based Flask application that scans AWS EC2 instances and checks basic server security configurations.
 
@@ -78,13 +101,16 @@ A Python-based Flask application that scans AWS EC2 instances and checks basic s
 - Ansible-based remediation
 - AWS integration using Boto3
 
+**Technologies:** Python, Flask, AWS EC2, Boto3, Ansible, RHEL.
+
 ## Current Learning Focus
 
-- Red Hat Enterprise Linux and RHCSA preparation
-- AWS cloud infrastructure
+- Advanced Linux system administration
+- AWS cloud infrastructure and security
 - Ansible automation
 - Azure fundamentals
 - Docker and Jenkins
+- Prometheus and Grafana monitoring
 - Cloud security and DevOps practices
 
 ## Connect
